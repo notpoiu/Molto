@@ -1,6 +1,6 @@
 {
-  "version": "f386b19ff1d003cac542505c5157638bba93a38bd8cc3a217b5dead8a483d9f1",
-  "nextCodepoint": 58333,
+  "version": "f10c2477ee3ac83ff298e8df95971e7fd7499cea16d67e0d0dcda974272500cc",
+  "nextCodepoint": 58336,
   "icons": {
     "abc-sharp": 57344,
     "account-box-outline": 57345,
@@ -682,7 +682,10 @@
     "print-disabled-rounded": 58021,
     "print-error": 58022,
     "print-error-rounded": 58023,
+    "print-landscape-long-outline-sharp": 58333,
+    "print-landscape-short-outline-rounded": 58334,
     "print-lock-outline": 58024,
+    "print-portrait-short": 58335,
     "privacy-sharp": 58025,
     "production-quantity-limits-sharp": 58026,
     "prompt-suggestion": 58027,

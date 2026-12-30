@@ -1,6 +1,6 @@
 {
-  "version": "91458bc91310506afe5322026e4d8ac343cdbbfac16251b43c0875b7b95eff10",
-  "nextCodepoint": 58297,
+  "version": "98ea79328fda6b37c2e2a601141266cd589ec964dde403bd08201e1cff27f18d",
+  "nextCodepoint": 58300,
   "icons": {
     "ad-group-off-outline-sharp": 57344,
     "adaptive-audio-mic-rounded": 57345,
@@ -153,6 +153,7 @@
     "checkbook-outline": 57492,
     "cheer": 57493,
     "chess-knight-outline-rounded": 57494,
+    "chess-queen-off": 58297,
     "chevron-left": 57495,
     "chrome-maximize-outline-sharp": 57496,
     "chrome-reader-mode": 57497,
@@ -626,6 +627,8 @@
     "print-connect-outline-sharp": 57962,
     "print-lock-outline-rounded": 57963,
     "print-lock-rounded": 57964,
+    "print-portrait-long-outline": 58298,
+    "print-portrait-short-outline": 58299,
     "privacy-outline": 57965,
     "privacy-screen-outline-sharp": 57966,
     "pulse-alert-sharp": 57967,

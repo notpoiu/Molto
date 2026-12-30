@@ -1,6 +1,6 @@
 {
-  "version": "068e2d1efe9fd80279a61dd72358174ad633af343fa633332907f3a95f3eea84",
-  "nextCodepoint": 58358,
+  "version": "77109fd0263c3a128366ec107a8253b4912d026293556ff913f4bb75b9117120",
+  "nextCodepoint": 58362,
   "icons": {
     "abc": 57344,
     "ac-unit": 57345,
@@ -23,6 +23,9 @@
     "add-moderator-outline": 57362,
     "add-moderator-rounded": 57363,
     "add-triangle": 57364,
+    "ai-glasses": 58358,
+    "ai-glasses-sharp": 58359,
+    "ai-glasses-sound-rounded": 58360,
     "air-purifier-outline": 57365,
     "airline-seat-individual-suite-sharp": 57366,
     "airline-seat-legroom-extra-sharp": 57367,
@@ -915,6 +918,7 @@
     "tornado-outline": 58254,
     "total-dissolved-solids-outline-rounded": 58255,
     "touch-app-sharp": 58256,
+    "touch-double-2-hold-outline-sharp": 58361,
     "touch-double-rounded": 58257,
     "touch-triple-outline-rounded": 58258,
     "toys-and-games-outline": 58259,

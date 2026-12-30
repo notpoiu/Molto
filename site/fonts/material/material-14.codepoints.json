@@ -1,6 +1,6 @@
 {
-  "version": "faf972e33390e279df2cd10fe46c4cdcf7847b3ead8412764c5259ebb2ce8558",
-  "nextCodepoint": 58338,
+  "version": "75e51d26b923c8eba68519f0953fa4a7fe029fa18e4af8fdfefe2b9ed1cb5c22",
+  "nextCodepoint": 58340,
   "icons": {
     "account-balance": 57344,
     "account-balance-outline": 57345,
@@ -17,6 +17,7 @@
     "add-rounded": 57356,
     "add-row-below": 57357,
     "adf-scanner-outline-rounded": 57358,
+    "ai-glasses-outline-sharp": 58338,
     "air-purifier-rounded": 57359,
     "airline-seat-flat-outline": 57360,
     "airline-seat-flat-rounded": 57361,
@@ -499,6 +500,7 @@
     "lyrics-rounded": 57837,
     "magnify-docked-sharp": 57838,
     "magnify-fullscreen-outline-rounded": 57839,
+    "mail-gear": 58339,
     "mail-off-outline-sharp": 57840,
     "mail-spark-outline-rounded": 57841,
     "mail-spark-outline-sharp": 57842,
