@@ -345,8 +345,14 @@ local function ConvertSvgsToPngs(svgDir: string, pngDir: string)
 
 		local commandFile = `{pngDir}/../inkscape-{chunk[1]:match("([^/]+)%.svg$")}.txt`
 		fs.writeFile(commandFile, table.concat(lines, "\n") .. "\nquit\n")
-		RunCommand(`inkscape --shell < "{commandFile}"`, nil, false)
+		-- Since 1.3, Inkscape claims one shared D-Bus name on startup, and parallel processes crash racing for it.
+		-- A tag per process ($$ is the shell's pid) gives each its own name
+		local result = RunCommand(`INKSCAPE_APP_ID_TAG=molto$$ inkscape --shell < "{commandFile}"`, nil, false)
 		fs.removeFile(commandFile)
+
+		if not result.ok then
+			return `Failed to convert chunk from {chunk[1]:match("[^/]+$")}: Exit code {result.code}\n{result.stderr}`
+		end
 
 		return `Converted {#chunk} icons from {chunk[1]:match("[^/]+$")}`
 	end)
