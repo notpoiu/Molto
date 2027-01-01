@@ -52,18 +52,18 @@
     "SourceHash": "6439652a852d969b2916cffd09efb0ab9a6f2127b7b7692b7b0e48315b4b8029"
   },
   "lucide": {
-    "Count": 2306,
+    "Count": 2322,
     "Font": true,
     "FontParts": 2,
     "FontSources": [
-      "62905dd6ecce7287187336937fe6992c21d4f69db20ef31bae258efca69cc533",
-      "040c4c2e5d27e605c1235f88a676a57a8debef8cd2391e4ca383cfd321559dfc"
+      "b801f59ba503c9f2abd49dd47cc39e551beeebd243f3e683ebf9a58bce3bbcfe",
+      "4efd80949b2c37685bc7cb7b7ef2c58d5c9403e950fc5485f8e56fde61a12f22"
     ],
-    "Hash": "06d65f93156a3d94b12f63569c4fe2d9354ab848e54689e9669ec8a9f2b6dbcd",
+    "Hash": "c2b0b737100c3350c59546cd9a246077cba86cf95a75d51a5bf824dc343b5e11",
     "License": "ISC",
     "Name": "Lucide",
     "Sheets": 2,
-    "SourceHash": "669a6b3ad51769a9b5f428fa002c7f3bb582a111507d23a7070f60ae5cf02271"
+    "SourceHash": "411ad95cad70291c5b534232beb968d09aa62f0e3696c9e3724f71d328e8a0cf"
   },
   "material": {
     "Count": 16542,
@@ -133,21 +133,21 @@
     "SourceHash": "32002f52611fb4e68e8ba6622cdb12748595455837eef91f68be86153ddf496c"
   },
   "tabler": {
-    "Count": 7106,
+    "Count": 7164,
     "Font": true,
     "FontParts": 6,
     "FontSources": [
-      "f7d67869308c147267c3768f2ecada84499328a869d7289944ee791710406bfe",
-      "6203ac6c8926e7b6309a8d403ecbf5a0023144c8c185aa3420ef9b1d1f527d18",
-      "520028a940d3bf736527483222273cb1d0801d1a4dafebf4da45ba3700961d3a",
-      "f2fd3e30217b43194fe17667e92060e7cabd9826e3287ef8907b1085d66e697e",
-      "2653b9facb2994960f75406e158b1b1762f6001b12db20a6b927f96114030d57",
-      "31575028e5151a11c4b31e51277e74b7843dd4cfb6c4157e9fa9b50a66844ade"
+      "0a96ba8960099c83ef81ede6bc60f6c6ccdc68844d0e245956c950dbc1d7f539",
+      "36bedc873842debc4aceab878244e9a23b56dad76a5b62cb80e44bd65ce12aa8",
+      "1a78de94b5f2218db396dcc6c356745e9b8bf764a451668c56ed6e468dbdc51a",
+      "3ad5a6086c1e8bb02d8d382a35d6d9186f0c24a6697d976e65dbd7def83067d0",
+      "88b192898d367eb980908781c3cd51e8b055c9641972bf5da18a0ee4169e8b6b",
+      "16dea0790d3051194e976ac594497e6add54e7642e6a593590dad497720f4425"
     ],
-    "Hash": "845e660a4302d2d92e3165381278def31afa5922ac4c61afd4ea76b1f20d26b5",
+    "Hash": "583cb34d41199f55d2c20ba8ba6cdaa78e2d8551cf9396152c8357a2de403d4b",
     "License": "MIT",
     "Name": "Tabler",
     "Sheets": 5,
-    "SourceHash": "62757525d5bf05a866691a43796dc0aa7da98636303f94694585a5105e5888a8"
+    "SourceHash": "7024022a6612180b7ce91c27948d25a0b1a180af1629bc61ea04b142ff0ab96e"
   }
 }
